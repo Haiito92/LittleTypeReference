@@ -1,0 +1,1 @@
+Little Type Reference let's you reference types in the inspector. 

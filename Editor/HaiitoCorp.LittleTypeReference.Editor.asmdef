@@ -1,0 +1,18 @@
+{
+    "name": "HaiitoCorp.LittleTypeReference.Editor",
+    "rootNamespace": "HaiitoCorp.LittleTypeReference.Editor",
+    "references": [
+        "GUID:d1c247f8a211cf14d9f81de675786b7f"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

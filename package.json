@@ -1,0 +1,14 @@
+{
+  "name": "com.haiitocorp.littletypereference",
+  "version": "1.0.0",
+  "displayName": "Little Type Reference",
+  "description": "Let's you reference types in the inspector.",
+  "unity": "6000.0",
+  "dependencies": {
+  },
+  "author": {
+    "name": "Antoine Hanna (Haiito92)",
+    "email": "ahanna.pro@gmail.com",
+    "url": "https://github.com/Haiito92"
+  }
+}
